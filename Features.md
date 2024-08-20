@@ -1,0 +1,83 @@
+# Features overview
+
+Release Manager is deployable per organization.
+
+## Authentication
+
+- Google SSO
+
+## Roles & permissions
+
+**Superadmin**
+- Is a person who owns the whole instance of Release Manager. 
+- With direct access to the database.
+- Grants admin role to users.
+
+**Admin**
+- Role intended for engineering managers.
+- Admin has access to all projects and can create new projects.
+- Can invite users to a project. 
+
+**Project membership**
+- Non-admin users have to be invited to a project by an admin to access it.
+- There are three roles within the project:
+  - Owner 
+  - Editor (intended for engineers)
+  - Viewer (intended for product managers etc.)
+
+| Role           | Users RD | Settings | Project CRUD | Project membership CRUD | Project environments CRUD | Release CRUD | Populating release to GitHub | Sending Slack notification | Deployment CRD |
+|----------------|----------|----------|--------------|-------------------------|---------------------------|--------------|------------------------------|----------------------------|----------------|
+| Admin          | RD       | Yes      | CRUD         | CRUD                    | CRUD                      | CRUD         | Yes                          | Yes                        | CRD            |
+| Project owner  | -        | No       | RU           | R                       | CRUD                      | CRUD         | Yes                          | Yes                        | CRD            |
+| Project editor | -        | No       | RU           | R                       | CRUD                      | CRUD         | Yes                          | Yes                        | CRD            |
+| Project viewer | -        | No       | R            | R                       | R                         | R            | No                           | No                         | R              |
+
+> TODO vysvětlit owner role
+ 
+## Users managements
+- Admins can see all users within the app.
+- Admins can delete non-admin users.
+- Admin users can be deleted only by superadmin directly in the database. 
+ 
+## Settings 
+- Admin has access to settings in order to enable integrations with GitHub and Slack.
+
+## Project
+- The project represents a deployable app for a specific platform (e.g. web or backend).
+- Each project has a repository on GitHub.
+- Each project has a dedicated Slack channel.
+
+> In STRV, each project has a repository on GitHub and a dedicated Slack channel.
+
+## Project membership
+- Non-admin users have to be invited to access a project.
+- Invitation link is sent to user's email.
+
+## Project environment
+- Virtual entities that represents the environments where project is deployed (e.g. staging, production).
+- To make tool more flexible, environments are not "hardcoded" but any number of environments can be defined for each project.
+
+> For STRV, it would be enough to have 3 environments for each project: dev, staging and prod.
+
+## Release
+- Release can be created within a project.
+- Release is linked with a source code by git tag.
+  - Project must be connected to a GitHub repository in order to fetch repository tags for release creation.
+  - New git tag cannot be created within the ReleaseManager for now.
+  - Given git tag can be used only once for release creation.
+
+## Generating release notes 
+- When git tag is provided for release notes, there is an option to generate release notes. 
+- ReleaseManager calls GitHub API for this purpose.
+
+## Creating/updating release to GitHub 
+- When release is created within the ReleaseManager, it can be populated to GitHub.
+- If release on GitHub with given tag does not exist, it is created.
+- If release on GitHub with given tag exists, it is updated.
+
+## Sending Slack notification
+- When release is created within the ReleaseManager, notification with release details can be sent to project's Slack channel.
+
+## Deployment
+- As far as MVP is concerned, deployment is purely virtual entity.
+- It is basically a log that holds information about deployments to inform users on which environments given releases are deployed.
