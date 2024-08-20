@@ -1,4 +1,4 @@
-![ReleaseManager](https://camo.githubusercontent.com/3a25439b71697780b5205616c459d7531e3c60430a6cd355ad18787ed5d8a861/68747470733a2f2f692e6962622e636f2f674637514844702f72656c656173652d6d616e616765722e706e67)
+![ReleaseManager](images/rm.png)
 
 ## What is ReleaseManager?
 
