@@ -47,6 +47,8 @@ The tool is deployed per organization, and it provides the functionality to comm
 - Information for all team members (including non-developer members) on past and currently deployed releases.
 - A first step towards a unified tool for all day-to-day operations related to release management and release planning.
 
+- TODO sepsat základní přehled právě tady.
+
 See detailed [features](Features.md).
 
 
