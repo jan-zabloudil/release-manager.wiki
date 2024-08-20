@@ -2,6 +2,8 @@
 
 Release Manager is deployable per organization.
 
+TODO ambigious language
+
 ## Authentication
 
 - Google SSO
@@ -28,8 +30,8 @@ Release Manager is deployable per organization.
 | Role           | Users RD | Settings | Project CRUD | Project membership CRUD | Project environments CRUD | Release CRUD | Populating release to GitHub | Sending Slack notification | Deployment CRD |
 |----------------|----------|----------|--------------|-------------------------|---------------------------|--------------|------------------------------|----------------------------|----------------|
 | Admin          | RD       | Yes      | CRUD         | CRUD                    | CRUD                      | CRUD         | Yes                          | Yes                        | CRD            |
-| Project owner  | -        | No       | RU           | R                       | CRUD                      | CRUD         | Yes                          | Yes                        | CRD            |
-| Project editor | -        | No       | RU           | R                       | CRUD                      | CRUD         | Yes                          | Yes                        | CRD            |
+| Project owner  | -        | No       | R            | R                       | CRUD                      | CRUD         | Yes                          | Yes                        | CRD            |
+| Project editor | -        | No       | R            | R                       | CRUD                      | CRUD         | Yes                          | Yes                        | CRD            |
 | Project viewer | -        | No       | R            | R                       | R                         | R            | No                           | No                         | R              |
 
 > TODO vysvětlit owner role
@@ -70,13 +72,14 @@ Release Manager is deployable per organization.
 - When git tag is provided for release notes, there is an option to generate release notes. 
 - ReleaseManager calls GitHub API for this purpose.
 
-## Creating/updating release to GitHub 
+## Creating/updating release on GitHub 
 - When release is created within the ReleaseManager, it can be populated to GitHub.
 - If release on GitHub with given tag does not exist, it is created.
 - If release on GitHub with given tag exists, it is updated.
 
 ## Sending Slack notification
 - When release is created within the ReleaseManager, notification with release details can be sent to project's Slack channel.
+- TODO zmínit release configuration message
 
 ## Deployment
 - As far as MVP is concerned, deployment is purely virtual entity.

@@ -14,45 +14,41 @@ Currently, there aren’t many tools available, especially tools that are cloud 
 
 ### Platforms 
 
-- The goal of the project is to provide a backend app.
+- The goal of the project is to **provide a backend app**.
 - The frontend app is not part of the project.
 - In STRV, it is intended to use the backend app in combination with a low-code platform (e.g. Retool) to create a frontend app.
 - Screenshots of the UI created in Retool will be used in this Wiki for demonstration purposes.
-
-### Backend app
-
-- Backend app is written in Go (1.22) and provides REST API.
-- Other technologies/services used:
-  - [Supabase](https://supabase.com/) (Auth, Postgres database)
-  - [Resend](https://resend.com) (email service)
-
-### Deployment
-
-- The backend app is dockerized and can be deployed to any cloud provider.
-- Postgres database is provided by Supabase. 
-
-See [deployment page](Deployment.md) for more details.
 
 ### Current project phase
 
 MVP was implemented for diploma thesis at [FIS VSE](https://fis.vse.cz/).   
 
-**MVP Scope**:
+#### MVP goal 
 
-The tool is deployed per organization, and it provides the functionality to communicate new releases, as well as track the ones that are currently deployed on each environment.
+- The app is deployed per organization.
+- The app enables to create new releases and track the ones that are currently deployed on each environment. 
+- The app provides the functionality to communicate new releases to all team members.
 
-**MVP product value**
+See detailed [features list](Features.md).
 
-- Automation: release creation automatically triggers GitHub release and a post to the Slack channel.
-- Information for all team members (including non-developer members) on past and currently deployed releases.
-- A first step towards a unified tool for all day-to-day operations related to release management and release planning.
+### Future development
 
-- TODO sepsat základní přehled právě tady.
+TODO
 
-See detailed [features](Features.md).
+### Running the app
 
+- See page [Running the app](Running-the-app.md) for instructions on how to run the app locally or deploy it to the cloud.
+- See page [Initial app settings](Initial-app-settings.md) for initial app settings after the deployment.
 
+### Backend app
 
+- Backend app is written in Go (1.22) and provides REST API.
+- REST API documentation is available in project's repository. 
+- Other technologies/services used:
+  - [Supabase](https://supabase.com/) (Auth, Postgres database)
+  - [Resend](https://resend.com) (email service)
+
+See [technical documentation](Technical-documentation.md) for more details.
 
 
 
