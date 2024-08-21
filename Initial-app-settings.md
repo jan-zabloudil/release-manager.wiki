@@ -46,7 +46,7 @@
 2. Go to **Your apps**. 
 3. **Create a new app** for workspace where you want to integrate the Release Manager.
 4. First you need to **Install the app** to the workspace.
-5. In the **Instal the app** section, you will also find **Bot User OAuth Token**.
+5. In the **Install the app** section, you will also find **Bot User OAuth Token**.
 6. Copy the token and paste it to the Release Manager settings.
 7. To set permissions for your app, go to **OAuth & Permissions > Scopes > Bot Token scopes** and add `chat:write` or `chat:write.public` (bot can send messages to channels he is not a member of).
 

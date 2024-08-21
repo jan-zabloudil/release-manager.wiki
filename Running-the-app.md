@@ -28,6 +28,8 @@ Go application connects to Postgres database provided by Supabase and uses Supab
 | `SUPABASE_API_SECRET_KEY` | run `service_role key` -> `service_role key`                                        |
 | `SUPABASE_DATABASE_URL`   | for local development use `postgresql://postgres:postgres@localhost:54322/postgres` |
 
+> Database migrations are located in `<project root>/supabase` folder.
+
 #### Google SSO 
 
 - Use Google OAuth for authentication.

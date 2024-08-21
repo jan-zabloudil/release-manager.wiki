@@ -2,6 +2,8 @@
 
 The vision is to develop a cloud and platform-agnostic tool that streamlines daily operations in release management, planning and deployments.
 
+ReleaseManager should be the source of truth for releases (and possibly deployments). Meaning that all releases should be created in ReleaseManager and then propagated to other services (e.g. GitHub).  
+
 ### Motivation
 
 Currently, there aren’t many tools available, especially tools that are cloud and platform-agnostic, meaning that can be used to manage releases and deployments to various cloud providers, such as AWS or GCP, and that would be suitable for platforms like the backend, web or mobile.
@@ -31,14 +33,14 @@ MVP was implemented for diploma thesis at [FIS VSE](https://fis.vse.cz/).
 
 See detailed [features list](Features.md).
 
-### Future development
+#### Future development
 
-TODO
+See [features ideas](Features-ideas.md).
 
 ### Running the app
 
 - See page [Running the app](Running-the-app.md) for instructions on how to run the app locally or deploy it to the cloud.
-- See page [Initial app settings](Initial-app-settings.md) for initial app settings after the deployment.
+- See page [Initial app settings](Initial-app-settings.md) for initial app settings after deployment.
 
 ### Backend app
 
@@ -48,7 +50,7 @@ TODO
   - [Supabase](https://supabase.com/) (Auth, Postgres database)
   - [Resend](https://resend.com) (email service)
 
-See [technical documentation](Technical-documentation.md) for more details.
+See [backend app development notes](Backend-app.md) where you can find some technical details worth mentioning.
 
 
 
