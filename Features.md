@@ -44,6 +44,8 @@
 ## Settings 
 - Admin has access to settings in order to enable integrations with GitHub and Slack.
 
+<img src="images/settings.png" alt="Settings" width="800">
+
 ## Project
 - The project represents a deployable app for a specific platform (e.g. web or backend).
 - Each project has a repository on GitHub.
