@@ -48,12 +48,21 @@
 
 ## Project
 - The project represents a deployable app for a specific platform (e.g. web or backend).
-- Each project has a repository on GitHub.
-- Each project has a dedicated Slack channel.
+
+Screenshoty výpis projektů
+
+
+- Each project has a repository on GitHub. / přepsat na to, že můžu připojit github repository
+- Each project has a dedicated Slack channel. / přepsat 
+
+/ tady screenshot nastavení projektu
+
 
 ## Project membership
-- Non-admin users have to be invited to access a project.
+- Non-admin users have to be invited to access a project. / dopsat grant editor or viewer role
 - Invitation link is sent to user's email.
+
+<img src="images/email.png" alt="Email" width="600">
 
 ## Project environment
 - Virtual entity that represents the environments where project is deployed (e.g. staging, production).
@@ -67,11 +76,15 @@
   - Project must be connected to a GitHub repository in order to fetch repository tags for release creation.
   - New git tag cannot be created within the ReleaseManager for now.
 
+TODO výpis releasů
+
 > We have decided that ReleaseManager should not control the creation of git tags for now.
 > But this functionality could be added in the future.
 
 ## Generating release notes 
 - When git tag is provided for release notes, there is an option to generate release notes. 
+
+TODO ukázat, jak generuji release notes
 
 ## Creating/updating release on GitHub 
 - When release is created within the ReleaseManager, it can be populated to GitHub.
@@ -86,10 +99,16 @@
   - Release notes
   - Git tag and link to GitHub
   - Last deployment
-- Message text and which params are included in the message can be configured for each project. 
+
+<img src="images/slack.png" alt="Slack" width="600">
+
+- Message text and which params are included in the message can be configured for each project.
+
+<img src="images/release-notification-config.png" alt="Release notification config" width="600">
 
 > This solution was chosen because it is more flexible than having fixed notification content.
 > But of course for needs of STRV, fixed message content could be enough.
+
  
 ## Comments on automation of release creation
 
@@ -102,3 +121,5 @@
 ## Deployment
 - As far as MVP is concerned, deployment is purely virtual entity.
 - It is basically a log that holds information about deployments to inform users on which environments given releases are deployed.
+
+// přehled deployments

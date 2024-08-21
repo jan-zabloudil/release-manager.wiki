@@ -1,5 +1,8 @@
 # Backend app development notes
 
+- Backend app is written in Go (1.22) and provides REST API.
+- REST API documentation is available in project's repository.
+  - It was decided to not version the API (at least for MVP) 
 - Layered architecture is used:
   - Transport layer (`transport` package)
   - Service layer (`service` package)
@@ -12,8 +15,9 @@
   - There is no official Go client for Supabase, therefore [nedpals/supabase-go](https://github.com/nedpals/supabase-go) is used. To fix some issues and add missing funcionalities, forked repos are used:
     - [nedpals/supabase-go](https://github.com/jan-zabloudil/supabase-go)
     - [nedpals/postgrest-go](https://github.com/jan-zabloudil/postgrest-go)
-    - TODO dopsat info o tom, že jen část potřebuji
 - [Resend](https://resend.com) is used for sending emails.
+
+TODO dopsat info o tom, že balíčky jsou více upravené, že by bylo potřeba
 
 ## Tests 
 
