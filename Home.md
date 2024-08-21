@@ -1,4 +1,4 @@
-![ReleaseManager](images/rm.png)
+<img src="images/rm.png" width="400" />
 
 ## What is ReleaseManager?
 
