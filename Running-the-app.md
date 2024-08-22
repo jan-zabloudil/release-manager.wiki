@@ -1,7 +1,7 @@
 ### Table of contents
 
-1. [Locally](#locally)
-2. [Deployment to cloud](#deployment-to-cloud)
+- [Locally](#locally)
+- [Deployment to cloud](#deployment-to-cloud)
 
 ## Locally
 

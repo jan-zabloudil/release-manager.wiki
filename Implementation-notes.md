@@ -46,14 +46,14 @@
 
 This section provide detailed implementation information that is worth mentioning.
 
-## Auth
+### Auth
 
-### Google SSO
+#### Google SSO
 - Supabase Auth is used for authentication.
 - Google SSO is preferred method for signing in.
 - How to setup Google SSO and use it, see [Running the app](Running-the-app#google-sso-) page. 
 
-### Supabase Auth API
+#### Supabase Auth API
 - Supabase Auth API provides endpoints for refreshing access tokens, so this functionality is not implemented in the backend app. 
 - If email authentication is enabled in the future, Supabase also offers endpoints for email verification, password resets, and other related functions. 
 - To access Supabase API documentation, navigate to `Supabase > Choose project > API Docs > Authentication\User Management`. 
@@ -61,12 +61,12 @@ This section provide detailed implementation information that is worth mentionin
 
 > The only exception, where the backend app provides an auth related endpoint, is for accessing custom user data (e.g., roles) stored in the `public.users` table. [Read](https://github.com/jan-zabloudil/release-manager/pull/156) why this solution was chosen.
 
-### Users table
+#### Users table
 - In Supabase, user data is stored in the `auth.users` table.
 - However, data in `auth.users` cannot be directly accessed in the database.
 - The `public.users` table is used for storing user data that can be easily accessed in the database, as [suggested by Supabase](https://supabase.com/docs/guides/auth/managing-user-data).
 
-### Implications of not controlling user registration
+#### Implications of not controlling user registration
 
 - Since user registration is not controlled by the backend app, certain scenarios must be handled exclusively at the database level. 
 - For example, populating data in the public.users table when a user signs up for the first time.
