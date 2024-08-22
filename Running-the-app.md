@@ -110,16 +110,15 @@ Get values for database/Supabase API env variables.
   - Run the migrations manually from Supabase CLI.
   - Run the migrations in the pipeline (e.g. GitHub Actions), which is the preferred method.
 
-**Running manually from CLI**
+Running manually from CLI:
 1. Navigate to the project root directory.
 2. Run `supabase login`
 3. Run `supabase db push` to apply migrations.
 
 If you want to reset the database and apply migrations, run `supabase db reset --linked` (only `supabase db reset` would reset a local database).
 
-**Running in the pipeline**
-
-- I have only tested running migrations as part of my deployment pipeline in GitHub actions.
+Running in the pipeline:
+- It only has been tested as part of deployment pipeline in **GitHub actions**.
 - See [Supabase docs](https://supabase.com/docs/guides/cli/managing-environments#configure-github-actions).
 
 ```yaml
@@ -147,7 +146,7 @@ jobs:
       - run: supabase link --project-ref $SUPABASE_PROJECT_ID
       - run: supabase db push
 ```
-**How to get the values?**
+How to get the values?
 
 | Value                       |                                                                                                                                  |
 |-----------------------------|----------------------------------------------------------------------------------------------------------------------------------|
