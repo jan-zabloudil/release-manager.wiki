@@ -2,11 +2,11 @@
 
 Welcome to the ReleaseManager Wiki! See the list of available pages below:
 
-- [Running the app](Running-the-app.md)
-- [App settings](App-settings.md)
-- [Implementation notes](Implementation-notes.md)
-- [Features](Features.md)
-- [Features ideas](Features-ideas.md)
+- [Features](Features)
+- [Running the app](Running-the-app)
+- [App settings](App-settings)
+- [Implementation notes](Implementation-notes)
+- [Feature ideas](Feature-ideas)
 
 ### What is ReleaseManager?
 
@@ -37,18 +37,16 @@ ReleaseManager should be the source of truth for releases (and possibly deployme
 ### MVP
 
 - The MVP was implemented for a diploma thesis at [FIS VSE](https://fis.vse.cz/).
-
-#### MVP goal
-
-- The tool is deployed on a per-organization basis.
-- The tool enables the creation of new releases and tracks those currently deployed in each environment.
-- The tool provides functionality to communicate new releases to all team members.
+- MVP goals:
+  - The tool is deployed on a per-organization basis.
+  - The tool enables the creation of new releases and tracks those currently deployed in each environment.
+  - The tool provides functionality to communicate new releases to all team members.
 
 See detailed [features list](Features.md).
 
 ### Future development
 
-See [features ideas](Features-ideas.md).
+See [features ideas](Feature-ideas.md).
 
 ### Running the app
 
@@ -63,4 +61,4 @@ See [features ideas](Features-ideas.md).
   - [Supabase](https://supabase.com/) (Auth, Postgres database)
   - [Resend](https://resend.com) (email service)
 
-Refer to the [backend app development notes](Implementation-notes.md) page for additional technical details worth mentioning.
+See [implementation notes](Implementation-notes.md) page for implementation details worth mentioning.
