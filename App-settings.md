@@ -29,6 +29,8 @@ This page provides guidance on configuring app settings once the app is up and r
  
 ## 2. Settings 
 
+Integrations with Slack and GitHub can be configured in the app settings.
+
 `POST /settings` (see detailed description in API documentation)
 
 ### Slack integration
