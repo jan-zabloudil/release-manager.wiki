@@ -6,7 +6,7 @@
 - [Implementation notes](#implementation-notes)
 - [Refactoring candidates](#refactoring-candidates)
 
-### Backend app overview
+## Backend app overview
 
 - The backend application is written in Go (version 1.22) and provides a REST API.
 - The REST API documentation is available in the project's repository.
