@@ -8,7 +8,7 @@
 1. Clone the repository and navigate to the project root directory.
 2. Create .env file in the root directory.
 
-### Supabase local setup (Database and Auth)
+### 1. Supabase local setup (Database and Auth)
 
 Go application connects to Postgres database provided by Supabase and uses Supabase Auth API.
 
@@ -16,7 +16,7 @@ Go application connects to Postgres database provided by Supabase and uses Supab
 2. Navigate to project root directory
 3. Run `supabase start` to start the Supabase instance.
 
-#### Database & Supabase Auth API
+#### 1.1 Database & Supabase Auth API
 
 1. Run `supabase db reset` (this will reset the database and apply migrations) or `supabase db migrate` (this will apply migrations only)
 2. Run `supabase status` to see status of Supabase instance and information you need for env variables.
@@ -30,7 +30,7 @@ Go application connects to Postgres database provided by Supabase and uses Supab
 
 > Database migrations are located in `<project root>/supabase/migrations`.
 
-#### Google SSO 
+#### 1.2 Google SSO 
 
 - Use Google OAuth for authentication.
 - How to create a Google OAuth client? See [official docs](https://support.google.com/cloud/answer/6158849?hl=en) or watch [Supabase tutorial](https://support.google.com/cloud/answer/6158849?hl=en).
@@ -53,7 +53,7 @@ Go application connects to Postgres database provided by Supabase and uses Supab
 
 Supabase local setup is done!
 
-### Resend 
+### 2. Resend 
 
 [Resend](https://resend.com) is used for sending emails.
 
@@ -70,7 +70,7 @@ Supabase local setup is done!
 
 Resend setup is done!
 
-### Add remaining variables to your .env file
+### 3. Add remaining variables to your .env file
 
 | Env variable                             | Description                                                                                                                              | Default |
 |------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|---------|
@@ -81,7 +81,7 @@ Resend setup is done!
 | `CLIENT_SERVICE_ACCEPT_INVITATION_ROUTE` | The route where the client app's accept invitation page is located.	                                                                     | -       |
 | `CLIENT_SERVICE_REJECT_INVITATION_ROUTE` | The route where the client app's reject invitation page is located.	                                                                     | -       |
 
-### Run the app
+### 4. Run the app
 
 - `make run_local` to run the app locally.
 
@@ -89,12 +89,12 @@ Resend setup is done!
 
 - The app is dockerized and can be deployed to any cloud provider.
 
-### Supabase production setup
+### 1. Supabase production setup
 
 1. Create a new project on [Supabase](https://supabase.com/).
 2. When creating a project, be sure to save the database password—you will need it later.
 
-#### Database & Supabase Auth API
+#### 1.1 Database & Supabase Auth API
 
 Get values for database/Supabase API env variables. 
 
@@ -104,7 +104,7 @@ Get values for database/Supabase API env variables.
 | `SUPABASE_API_SECRET_KEY` | `Supabase > Your project > Project settings > API > Project API keys`                                                                                                                                                                                                                                                                                                                                             |
 | `SUPABASE_DATABASE_URL`   | `Supabase > Your project > Project settings > Database > Connection string.`<br/><br /> There are two modes available [Transaction or Session mode](https://supabase.com/docs/guides/database/connecting-to-postgres).<br /><br />**IMPORTANT** If you use transaction mode, you might encounter a bug described [in this issue](https://github.com/jackc/pgx/issues/1847). A possible solution is also provided. |
 
-#### Running migrations
+#### 1.2 Running migrations
 
 - There are two options how to run migration on Supabase instance.
   - Run the migrations manually from Supabase CLI.
@@ -155,21 +155,21 @@ jobs:
 | `Supabase project ID`       | `Supabase > Your project > Project settings > General > Reference ID`                                                            |
 | `Supabae database password` | If you don't remember password, you can reset it in `Supabase > Your project > Project settings > Database >  Database password` |
 
-#### Google SSO 
+#### 1.3 Google SSO 
 
 - Prepare Google OAuth client as described in the local setup.
 - Instead of adding Google OAuth values to the .env file (as done for local development), navigate to `Supabase > Your project > Authentication > Providers > Google` and configure Google OAuth directly there.
 
-#### Disable Supabase Data API
+#### 1.4 Disable Supabase Data API
 - Supabase provides RESTful endpoints for all database entities using [PostgREST](https://docs.postgrest.org/en/v12/). 
 - However, since we are connecting to the database directly from the Go application, we don't need PostgREST.
 - Additionally, row-level security is not configured for database entities, making it unsafe to expose the database via PostgREST.
 - To disable PostgREST, navigate to `Supabase > Your project > Settings > Data API Settings` and turn it off.
 
-### Resend
+### 2. Resend
 
 - Similar to local setup.
 
-### Add remaining variables to your .env file
+### 3. Add remaining variables to your .env file
 
 - Similar to local setup.

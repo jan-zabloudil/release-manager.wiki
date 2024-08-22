@@ -72,7 +72,7 @@ This section provide detailed implementation information that is worth mentionin
 - For example, populating data in the public.users table when a user signs up for the first time.
 - See migrations file for an overview of the triggers and PostgreSQL functions used for this purpose.
 
-## Using GitHub webhooks 
+### Using GitHub webhooks
 
 - ReleaseManager is built on the idea that it should be the source of truth for releases.
 - The concept is that releases are managed within ReleaseManager and then propagated to GitHub.

@@ -50,7 +50,9 @@
 | Project viewer | -                | No       | R            | R                       | R                        | R            | No                         | No                         | R               |
 
 > The owner and editor roles currently have the same permissions.
+> 
 > The owner role was introduced to track who created the project.
+>
 > This role may become more useful in the future when additional features are implemented and different permissions are required.
  
 ## Users management
