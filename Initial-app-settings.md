@@ -60,7 +60,7 @@
 3. Choose repositories (all repositories or only selected ones).
 4. Grant following **repository permissions**:
    - Read access to metadata
-   - Read and write access to code
+   - Read and write access to contents
 
 #### GitHub webhooks 
 

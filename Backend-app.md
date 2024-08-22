@@ -12,12 +12,13 @@
 - [Supabase](https://supabase.com) is used for auth and Postgres database.
   - Go application accessing Postgres database directly ([PostgREST](https://supabase.com/docs/guides/api) is not used).
   - Go application uses Supabase Auth API for validating user's access tokens.
-  - There is no official Go client for Supabase, therefore [nedpals/supabase-go](https://github.com/nedpals/supabase-go) is used. To fix some issues and add missing funcionalities, forked repos are used:
+  - There is no official Go client for Supabase, therefore [nedpals/supabase-go](https://github.com/nedpals/supabase-go) is used. To fix some issues and add missing functionalities, forked repos are used:
     - [nedpals/supabase-go](https://github.com/jan-zabloudil/supabase-go)
     - [nedpals/postgrest-go](https://github.com/jan-zabloudil/postgrest-go)
 - [Resend](https://resend.com) is used for sending emails.
 
-TODO dopsat info o tom, že balíčky jsou více upravené, že by bylo potřeba
+> At the initial stage of the project, PostgREST was considered as a possible solution for accessing the database.
+> This approach was abandoned because it would introduce limitations (complex queries and transactions).
 
 ## Tests 
 

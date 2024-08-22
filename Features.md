@@ -48,15 +48,10 @@
 
 ## Project
 - The project represents a deployable app for a specific platform (e.g. web or backend).
+- Project has to be connected to a GitHub repository in order to create releases.
+- Project settings also includes configuration for sending release notifications to Slack. See [Sending release notification](#sending-release-notification) for more details.
 
-Screenshoty výpis projektů
-
-
-- Each project has a repository on GitHub. / přepsat na to, že můžu připojit github repository
-- Each project has a dedicated Slack channel. / přepsat 
-
-/ tady screenshot nastavení projektu
-
+<img src="images/project-settings.png" alt="Project settings" width="800">
 
 ## Project membership
 - Non-admin users have to be invited to access a project. / dopsat grant editor or viewer role
@@ -74,24 +69,22 @@ Screenshoty výpis projektů
 - Release can be created within a project.
 - Release is linked with a source code by git tag.
   - Project must be connected to a GitHub repository in order to fetch repository tags for release creation.
-  - New git tag cannot be created within the ReleaseManager for now.
-
-TODO výpis releasů
 
 > We have decided that ReleaseManager should not control the creation of git tags for now.
+> Creation of git tags should stay as part of engineering workflow (e.g. creating git tag via CLI).
 > But this functionality could be added in the future.
 
 ## Generating release notes 
 - When git tag is provided for release notes, there is an option to generate release notes. 
 
-TODO ukázat, jak generuji release notes
+<img src="images/new-release.png" alt="New release" width="600">
 
 ## Creating/updating release on GitHub 
 - When release is created within the ReleaseManager, it can be populated to GitHub.
 - If release on GitHub with given tag does not exist, it is created.
 - If release on GitHub with given tag exists, it is updated.
 
-## Sending releae notification to Slack
+## Sending release notification
 - When release is created within the ReleaseManager, notification with release details can be sent to project's Slack channel.
 - Release notification consists of message and following params:
   - Project 
@@ -109,7 +102,6 @@ TODO ukázat, jak generuji release notes
 > This solution was chosen because it is more flexible than having fixed notification content.
 > But of course for needs of STRV, fixed message content could be enough.
 
- 
 ## Comments on automation of release creation
 
 - Initially, we planned to automate creating a GitHub release and sending a Slack notification when a release was made in ReleaseManager. 
@@ -122,4 +114,4 @@ TODO ukázat, jak generuji release notes
 - As far as MVP is concerned, deployment is purely virtual entity.
 - It is basically a log that holds information about deployments to inform users on which environments given releases are deployed.
 
-// přehled deployments
+<img src="images/deployments.png" alt="Deployments" width="800">
