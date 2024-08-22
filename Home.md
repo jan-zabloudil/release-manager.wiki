@@ -1,4 +1,4 @@
-### Wiki pages
+## Wiki pages
 
 Welcome to the ReleaseManager Wiki! See the list of available pages below:
 

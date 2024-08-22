@@ -116,7 +116,7 @@ But the database model **does not enforce this behavior**. It allows for the pos
 
 But we agreed the database model could be improved to better reflect the application's behavior.
 
-#### Possible solutions 
+#### Possible solution 
 
 - Introduce a new entity, `github_repo`.
 - Each project would reference a `github_repo`.
