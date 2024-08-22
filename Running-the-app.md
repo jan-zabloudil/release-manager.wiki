@@ -1,4 +1,4 @@
-# Running the app 
+### Table of contents
 
 1. [Locally](#locally)
 2. [Deployment to cloud](#deployment-to-cloud)

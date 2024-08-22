@@ -1,4 +1,12 @@
-# Backend app development notes
+### Table of contents
+
+- [Backend app overview](#backend-app-overview)
+- [Tests](#tests)
+- [Linters](#linters)
+- [Implementation notes](#implementation-notes)
+- [Refactoring candidates](#refactoring-candidates)
+
+### Backend app overview
 
 - The backend application is written in Go (version 1.22) and provides a REST API.
 - The REST API documentation is available in the project's repository.
@@ -33,6 +41,10 @@
 
 - `golangci-lint` is used for linting.
 - To run linters use `make run_linter`.
+
+## Implementation notes 
+
+This section provide detailed implementation information that is worth mentioning.
 
 ## Auth
 
@@ -73,6 +85,8 @@
   - GitHub repository is deleted
 
 ## Refactoring candidates
+
+The following sections describe potential refactoring candidates that were identified during the MVP implementation phase.
 
 ### Tests
 

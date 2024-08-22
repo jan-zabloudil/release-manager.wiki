@@ -1,6 +1,14 @@
-# ReleaseManager Wiki
+### Wiki pages
 
-### Introduction
+Welcome to the ReleaseManager Wiki! See the list of available pages below:
+
+- [Running the app](Running-the-app.md)
+- [App settings](App-settings.md)
+- [Implementation notes](Implementation-notes.md)
+- [Features](Features.md)
+- [Features ideas](Features-ideas.md)
+
+### What is ReleaseManager?
 
 <img src="images/rm.png" width="500">
 
@@ -26,7 +34,7 @@ ReleaseManager should be the source of truth for releases (and possibly deployme
 - At STRV, the backend application is intended for use with a low-code platform (e.g., Retool) to create a frontend application.
 - Screenshots of the UI created in Retool will be used in this Wiki for demonstration purposes
 
-### Current project phase
+### MVP
 
 - The MVP was implemented for a diploma thesis at [FIS VSE](https://fis.vse.cz/).
 
@@ -38,14 +46,14 @@ ReleaseManager should be the source of truth for releases (and possibly deployme
 
 See detailed [features list](Features.md).
 
-#### Future development
+### Future development
 
 See [features ideas](Features-ideas.md).
 
 ### Running the app
 
 - See page [Running the app](Running-the-app.md) for instructions on running the app locally or deploying it to the cloud.
-- See page [Initial app setup](Initial-app-setup.md) for instructions on setting up the app after deployment.
+- See page [Initial app setup](App-settings.md) for instructions on setting up the app after deployment.
 
 ### Backend app
 
@@ -55,4 +63,4 @@ See [features ideas](Features-ideas.md).
   - [Supabase](https://supabase.com/) (Auth, Postgres database)
   - [Resend](https://resend.com) (email service)
 
-Refer to the [backend app development notes](Backend-app.md) page for additional technical details worth mentioning.
+Refer to the [backend app development notes](Implementation-notes.md) page for additional technical details worth mentioning.

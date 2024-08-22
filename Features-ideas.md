@@ -1,5 +1,3 @@
-## Features ideas
-
 - Deployment to AWS and GCP
 - Release Attachments
   - Enables attaching files to a release (such as an OpenAPI specification).
