@@ -3,10 +3,9 @@ This page provides guidance on configuring app settings once the app is up and r
 #### Table of contents
 
 - [1. Granting admin roles to users](#1-granting-admin-roles-to-users)
-- [2. Settings](#2-releasemanager-settings)
+- [2. Settings](#2-settings)
   - [Slack integration](#slack-integration)
   - [GitHub integration](#github-integration)
-  - [GitHub webhooks](#github-webhooks)
 
 
 ## 1. Granting admin roles to users
@@ -59,7 +58,7 @@ This page provides guidance on configuring app settings once the app is up and r
 
 #### GitHub webhooks 
 
-> **Note**: Listening to GitHub webhooks is not mandatory, and it is more of experimental feature. Read more about it [here](Implementation-notes.md#using-github-webhooks-).
+> **Note**: Listening to GitHub webhooks is not mandatory, and it is more of experimental feature. Read more about it [here](Implementation-notes#using-github-webhooks-).
 
 Configuring [GitHub webhook](https://docs.github.com/en/webhooks/using-webhooks/creating-webhooks):
  - Webhook should listen to `delete tag event` and point it to the ReleaseManager endpoint `/webhooks/github/tags`

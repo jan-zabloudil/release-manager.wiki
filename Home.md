@@ -10,7 +10,7 @@ Welcome to the ReleaseManager Wiki! See the list of available pages below:
 
 ### What is ReleaseManager?
 
-<img src="images/rm.png" width="500">
+<img src="./images/rm.png" width="500">
 
 The vision is to develop a cloud and platform-agnostic tool that streamlines daily operations in release management, planning and deployments.
 
@@ -42,16 +42,16 @@ ReleaseManager should be the source of truth for releases (and possibly deployme
   - The tool enables the creation of new releases and tracks those currently deployed in each environment.
   - The tool provides functionality to communicate new releases to all team members.
 
-See detailed [features list](Features.md).
+See detailed [features list](Features).
 
 ### Future development
 
-See [features ideas](Feature-ideas.md).
+See [features ideas](Feature-ideas).
 
 ### Running the app
 
-- See page [Running the app](Running-the-app.md) for instructions on running the app locally or deploying it to the cloud.
-- See page [Initial app setup](App-settings.md) for instructions on setting up the app after deployment.
+- See page [Running the app](Running-the-app) for instructions on running the app locally or deploying it to the cloud.
+- See page [Initial app setup](App-settings) for instructions on setting up the app after deployment.
 
 ### Backend app
 
@@ -61,4 +61,4 @@ See [features ideas](Feature-ideas.md).
   - [Supabase](https://supabase.com/) (Auth, Postgres database)
   - [Resend](https://resend.com) (email service)
 
-See [implementation notes](Implementation-notes.md) page for implementation details worth mentioning.
+See [implementation notes](Implementation-notes) page for implementation details worth mentioning.

@@ -3,7 +3,7 @@
 1. [Locally](#locally)
 2. [Deployment to cloud](#deployment-to-cloud)
 
-## Locally 
+## Locally
 
 1. Clone the repository and navigate to the project root directory.
 2. Create .env file in the root directory.

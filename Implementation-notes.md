@@ -42,7 +42,7 @@
 - `golangci-lint` is used for linting.
 - To run linters use `make run_linter`.
 
-## Implementation notes 
+## Implementation notes
 
 This section provide detailed implementation information that is worth mentioning.
 
@@ -51,7 +51,7 @@ This section provide detailed implementation information that is worth mentionin
 ### Google SSO
 - Supabase Auth is used for authentication.
 - Google SSO is preferred method for signing in.
-- How to setup Google SSO and use it, see [Running the app](Running-the-app.md#google-sso-) page. 
+- How to setup Google SSO and use it, see [Running the app](Running-the-app#google-sso-) page. 
 
 ### Supabase Auth API
 - Supabase Auth API provides endpoints for refreshing access tokens, so this functionality is not implemented in the backend app. 

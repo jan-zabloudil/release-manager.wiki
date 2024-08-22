@@ -61,14 +61,14 @@
 ### Settings 
 - An admin has access to the settings to enable integrations with GitHub and Slack.
 
-<img src="images/settings.png" alt="Settings" width="800">
+<img src="./images/settings.png" alt="Settings" width="800">
 
 ### Project
 - Project represents a deployable app for a specific platform (e.g., web or backend).
 - Project must be connected to a GitHub repository to create a release within the project.
 - Project settings also include configuration options for sending release notifications to Slack. See [Sending release notifications](#sending-release-notification) for more details.
 
-<img src="images/project-settings.png" alt="Project settings" width="800">
+<img src="./images/project-settings.png" alt="Project settings" width="800">
 
 ### Project membership
 - Non-admin users must be invited to access a project.
@@ -96,7 +96,7 @@ However, this functionality could be added in the future.
 ### Generating release notes
 - When a git tag is provided, there is an option to generate release notes.
 
-<img src="images/new-release.png" alt="New release" width="600">
+<img src="./images/new-release.png" alt="New release" width="600">
 
 ### Creating/updating a release on GitHub 
 - When a release is created within ReleaseManager, it can be populated to GitHub.
@@ -112,11 +112,11 @@ However, this functionality could be added in the future.
   - Git tag and link to GitHub
   - Last deployment
 
-<img src="images/slack.png" alt="Slack" width="600">
+<img src="./images/slack.png" alt="Slack" width="600">
 
 - Message text and parameters included in the message can be configured for each project.
 
-<img src="images/release-notification-config.png" alt="Release notification config" width="600">
+<img src="./images/release-notification-config.png" alt="Release notification config" width="600">
 
 > This solution was chosen because it is more flexible than having fixed notification content. 
 > However, for STRV's needs, fixed message content might be sufficient.
@@ -134,4 +134,4 @@ However, this functionality could be added in the future.
 - As far as the MVP is concerned, deployment is purely a virtual entity. 
 - It essentially serves as a log that holds information about deployments, informing users about the environments where each release has been deployed
 
-<img src="images/deployments.png" alt="Deployments" width="800">
+<img src="./images/deployments.png" alt="Deployments" width="800">
