@@ -112,10 +112,9 @@ Get values for database/Supabase API env variables.
 
 Running manually from CLI:
 1. Navigate to the project root directory.
-2. Run `supabase login`
-3. Run `supabase db push` to apply migrations.
-
-If you want to reset the database and apply migrations, run `supabase db reset --linked` (only `supabase db reset` would reset a local database).
+2. Run `supabase login`.
+3. Run `supabase link --project-ref <project-id>` to link remote instance. 
+4. Run `supabase db push` to apply migrations.
 
 Running in the pipeline:
 - It only has been tested as part of deployment pipeline in **GitHub actions**.
