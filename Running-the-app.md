@@ -33,7 +33,7 @@ Go application connects to Postgres database provided by Supabase and uses Supab
 #### 1.2 Google SSO 
 
 - Use Google OAuth for authentication.
-- How to create a Google OAuth client? See [official docs](https://support.google.com/cloud/answer/6158849?hl=en) or watch [Supabase tutorial](https://support.google.com/cloud/answer/6158849?hl=en).
+- How to create a Google OAuth client? See [official docs](https://support.google.com/cloud/answer/6158849?hl=en) or watch [Supabase tutorial](https://youtu.be/_XM9ziOzWk4?si=Uo0f5h6EeakBRvbo).
 - Add following variables to .env file: 
 
 | Env variable                                 | Where do I find this value?                                                                                                            |
