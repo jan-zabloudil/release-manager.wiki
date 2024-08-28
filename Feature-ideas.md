@@ -10,6 +10,9 @@
 - Integration with Jira
   - This feature would be particularly useful for the QA team, enabling them to see which tickets are included in a given release.
 - Planning the testing phase based on release date
-  - A feature idea for the QA team.
+  - A feature idea from the QA team.
   - It’s crucial for the QA team to plan the testing phase of different features/bug fixes based on the release date.
   - It might also be beneficial for them to document testing results within ReleaseManager.
+- Managing project membership and invitations for users
+  - Enable users to leave projects on their own.
+  - Allow users to view and manage all project invitations within the app, including accepting or rejecting them (currently, users can only accept or reject invitations in the invitation email).
