@@ -123,3 +123,6 @@ But we agreed the database model could be improved to better reflect the applica
 
 > We discussed this during implementation but decided to refactor it in the post-MVP phase once we have a clearer understanding if this change is in a good direction.
 
+### Repository issues
+
+See also repository [issues](https://github.com/jan-zabloudil/release-manager/issues).
