@@ -23,9 +23,8 @@
 - [Supabase](https://supabase.com) is used for auth and Postgres database.
   - Go application access Postgres database directly ([PostgREST](https://supabase.com/docs/guides/api) is not used).
   - Go application uses Supabase Auth API for validating user's access tokens.
-  - There is no official Go client for Supabase, therefore [nedpals/supabase-go](https://github.com/nedpals/supabase-go) is used. To fix some issues and add missing functionalities, forked repos are used:
-    - [nedpals/supabase-go](https://github.com/jan-zabloudil/supabase-go)
-    - [nedpals/postgrest-go](https://github.com/jan-zabloudil/postgrest-go)
+  - There is no official Go client for Supabase, therefore [nedpals/supabase-go](https://github.com/nedpals/supabase-go) is used. To fix some issues and add missing functionalities, forked repos is used:
+    - [jan-zabloudil/supabase-go](https://github.com/jan-zabloudil/supabase-go)
 - [Resend](https://resend.com) is used for sending emails.
 
 > At the initial stage of the project, PostgREST was considered as a possible solution for accessing the database.
@@ -70,7 +69,7 @@ This section provide detailed implementation information that is worth mentionin
 
 - Since user registration is not controlled by the backend app, certain scenarios must be handled exclusively at the database level. 
 - For example, populating data in the public.users table when a user signs up for the first time.
-- See migrations file for an overview of the triggers and PostgreSQL functions used for this purpose.
+- See migration files for an overview of the triggers and PostgreSQL functions used for this purpose.
 
 ### Using GitHub webhooks
 
